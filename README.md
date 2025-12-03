@@ -1,10 +1,5 @@
 speedtest_tool v2.5 (ASCII UI)
 
-What's new in 2.5
-- Fixed basic mode rendering: UI now strictly separates basic vs advance rendering.
-- Rebuilt ui_ascii.py to be safe and PEP8-consistent.
-- core.py unchanged.
-
 Install
 -------
 python -m venv .venv
